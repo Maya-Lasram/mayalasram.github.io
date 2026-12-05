@@ -499,6 +499,25 @@ section:last-of-type {
   color: var(--muted);
 }
 
+.memoir-frame {
+  margin-top: 1.25rem;
+  border: 1px solid var(--line);
+  background: var(--band);
+}
+
+.memoir-placeholder {
+  min-height: 280px;
+  border: 0;
+}
+
+.memoir-embed {
+  display: block;
+  width: 100%;
+  min-height: 70vh;
+  border: 0;
+  background: var(--band);
+}
+
 /* Journal */
 .entry {
   display: grid;
