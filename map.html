@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sound Map — Maja Lasram</title>
+  <meta name="description" content="A moderated shared map of sounds. Upload a place-sound; Maja reviews every clip.">
+  <meta name="theme-color" content="#EBE4DB">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=film1">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav>
+    <div class="container">
+      <a href="index.html" class="logo">Maja Lasram</a>
+      <ul>
+        <li><a href="demarche.html">Approach</a></li>
+        <li><a href="recherche.html">Research</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li><a href="journal.html">Journal</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="map.html" class="active">Sound Map</a></li>
+        <li><a href="parcours.html">Background</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <p class="kicker">Sound map</p>
+      <h1>Shared listening places</h1>
+      <p class="subtitle">
+        A collective map of sounds tied to place. Anyone can propose a clip;
+        every upload is reviewed and approved by me before it appears.
+      </p>
+    </div>
+  </header>
+
+  <div class="container wide">
+    <section>
+      <p class="kicker">Map</p>
+      <h2>Preview surface</h2>
+      <p>
+        Pins below are placeholders. When audio files arrive, we connect a real map
+        and moderated storage so submissions stay curated.
+      </p>
+      <div class="map-shell">
+        <div class="map-canvas" aria-label="Placeholder sound map">
+          <span class="map-pin" style="left:28%;top:42%" data-label="Tunis · soon"></span>
+          <span class="map-pin" style="left:46%;top:58%" data-label="La Marsa · soon"></span>
+          <span class="map-pin" style="left:62%;top:36%" data-label="Field · soon"></span>
+        </div>
+        <p class="map-note">
+          Live map + approved community sounds: coming next, with audio and photo stills per pin.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <p class="kicker">Contribute</p>
+      <h2>Propose a sound</h2>
+      <p>
+        Send a place, a short note, and an audio file. Nothing goes public until I approve it.
+        For now this form opens your email — full upload system comes with the next build.
+      </p>
+      <form class="panel form-grid" action="mailto:lasram.maja@gmail.com" method="post" enctype="text/plain">
+        <label>
+          Place / city
+          <input type="text" name="place" placeholder="e.g. La Marsa market" required>
+        </label>
+        <label>
+          Your name
+          <input type="text" name="name" placeholder="How you want to be credited">
+        </label>
+        <label>
+          What we hear
+          <textarea name="note" placeholder="Time of day, what the sound is, why it matters"></textarea>
+        </label>
+        <label>
+          Audio file (attach in email for now)
+          <input type="text" name="audio" placeholder="Filename you will attach — .wav / .mp3 / .m4a">
+        </label>
+        <button class="btn" type="submit">Send proposal</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Maja Lasram · <a href="mailto:lasram.maja@gmail.com">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+
